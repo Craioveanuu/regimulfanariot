@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Regimul Fanariot</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+
+
+</head>
+
+<body>
+
+<div id="loading-screen">
+
+<div class="loading-content">
+
+
+<h1 class="loading-title">
+Cronica Epocii Fanariote
+</h1>
+
+<div class="map-line"></div>
+
+<div class="loading-bar">
+<div class="loading-progress"></div>
+</div>
+
+<p class="loading-text">
+Se deschid paginile istoriei...
+</p>
+
+</div>
+
+</div>
+
+<audio id="introSound" src="sunet/pergament.mp3"></audio>
+
+
+<!-- ===================================================== -->
+<!-- ================= FUNDAL ============================ -->
+<!-- ===================================================== -->
+
+<div class="overlay"></div>
+
+<!-- ===================================================== -->
+<!-- ================= HEADER ============================ -->
+<!-- ===================================================== -->
+
+<header>
+<h1>Regimul Fanariot</h1>
+<h3>Umbrele unei epoci străine în Țările Române</h3>
+</header>
+
+<!-- ===================================================== -->
+<!-- ================= MENIU ============================= -->
+<!-- ===================================================== -->
+
+<nav>
+<ul>
+<li><a href="#" onclick="schimbaPagina('intro')">
+    <i class="fa-solid fa-book"></i> Introducere
+</a></li>
+
+<li><a href="#" onclick="schimbaPagina('domni')">
+    <i class="fa-solid fa-crown"></i> Domnii Fanarioți
+</a></li>
+
+<li><a href="#" onclick="schimbaPagina('context')">
+    <i class="fa-solid fa-scroll"></i> Context
+</a></li>
+
+<li><a href="#" onclick="schimbaPagina('regim')">
+    <i class="fa-solid fa-landmark"></i> Trăsături
+</a></li>
+
+</ul>
+</nav>
+
+<!-- ===================================================== -->
+<!-- ================= INTRODUCERE ======================= -->
+<!-- ===================================================== -->
+
+<section id="intro" class="pagina activa">
+
+<h2>Introducere</h2>
+
+<div class="eseu">
+
+<img src="poze/introducere.jpg" class="img-eseu">
+
+<p>
+Secolul al XVIII-lea a reprezentat pentru Țările Române o perioadă de mari transformări politice, sociale și economice, cunoscută în istorie sub numele de epoca fanariotă.
+</p>
+
+<p>
+În această perioadă, domnii pământeni au fost înlocuiți cu domni de origine greacă, proveniți din cartierul Fanar al Constantinopolului, numiți direct de către sultan.
+</p>
+
+<p>
+Acești domnitori nu aveau legături reale cu populația și cu tradițiile politice ale Țărilor Române, iar scopul lor principal nu era dezvoltarea țării, ci menținerea favorurilor Porții Otomane.
+</p>
+
+<p>
+Scaunul domnesc se obținea în schimbul unor sume foarte mari de bani, motiv pentru care domnia devenea o adevărată investiție. Pentru a-și recupera cheltuielile, noii conducători au impus numeroase taxe și biruri.
+</p>
+
+<p>
+Creșterea fiscalității a afectat în mod direct populația, în special țăranii, care erau obligați să muncească tot mai mult și să plătească dări tot mai grele.
+</p>
+
+<p>
+În același timp, armata proprie a Țărilor Române a fost desființată, ceea ce a slăbit capacitatea de apărare și a accentuat dependența față de Imperiul Otoman.
+</p>
+
+<p>
+Boierii pământeni au pierdut treptat din puterea politică, fiind înlocuiți de funcționari greci, apropiați de domnitor și fideli intereselor acestuia.
+</p>
+
+<p>
+Totuși, epoca fanariotă nu a fost lipsită complet de reforme. Unii domni, precum Constantin Mavrocordat, au încercat să îmbunătățească administrația și să limiteze anumite abuzuri.
+</p>
+
+<p>
+Chiar dacă aceste reforme au avut unele efecte pozitive, ele nu au reușit să schimbe caracterul general al regimului, bazat pe control extern și pe exploatarea resurselor țării.
+</p>
+
+<p>
+Astfel, epoca fanariotă a rămas în memoria istorică drept o perioadă dificilă, care a influențat profund evoluția politică și socială a Țărilor Române.
+</p>
+
+</div>
+</section>
+
+
+<!-- ===================================================== -->
+<!-- ================= DOMNII ============================ -->
+<!-- ===================================================== -->
+
+<section id="domni" class="pagina">
+
+<h2>Domnii Fanarioți</h2>
+
+<p class="intro-domni">
+Aceștia sunt principalii domni fanarioți care au marcat istoria Țărilor Române între 1711 și 1821.
+Apasă pe fiecare pentru detalii.
+</p>
+
+<img src="poze/fanarioti.jpg" class="img-eseu">
+
+<div class="galerie">
+
+<div class="card" onclick="arata('nicolae')">
+Nicolae Mavrocordat
+</div>
+
+<div class="card" onclick="arata('constantin')">
+Constantin Mavrocordat
+</div>
+
+<div class="card" onclick="arata('ghica')">
+Grigore Ghica
+</div>
+
+<div class="card" onclick="arata('caragea')">
+Ioan Caragea
+</div>
+
+<div class="card" onclick="arata('sutu')">
+Alexandru Suțu
+</div>
+
+<div class="card" onclick="arata('ipsilanti')">
+Alexandru Ipsilanti
+</div>
+
+</div>
+
+<div class="timeline">
+1711 – începutul epocii →  
+1740 – reformele lui Constantin →  
+1813 – ciuma lui Caragea →  
+1821 – sfârșitul regimului
+</div>
+
+</section>
+
+
+
+<!-- ===================================================== -->
+<!-- ============== PANEL NICOLAE ======================== -->
+<!-- ===================================================== -->
+
+<div id="nicolae" class="panel">
+
+    <div class="info-rapida">
+<p><b>Ani de domnie:</b> 1711–1716</p>
+<p><b>Origine:</b> Fanar, Constantinopol</p>
+<p><b>Imagine:</b> începutul epocii fanariote</p>
+<p><b>Caracter:</b> loial Porții Otomane</p>
+</div>
+
+
+<div class="tabel">
+
+<h2>Nicolae Mavrocordat</h2>
+
+<div class="continut">
+
+<div class="stanga">
+<img src="poze/Nicolae Mavrocordat.png" class="poza-domn nicolae">
+
+</div>
+
+<div class="dreapta">
+
+<p>
+Primul domn fanariot adevărat al Țărilor Române,
+simbol al începutului decăderii.
+
+
+
+A venit ca un trimis al Porții Otomane,
+nu ca un apărător al intereselor locale.
+
+
+
+A introdus numeroși funcționari greci
+în administrație.
+
+
+
+Boierii pământeni au pierdut puterea,
+iar tradiția a fost lovită.
+
+
+
+Birurile au devenit tot mai grele,
+iar dreptatea s-a vândut pe bani.
+
+
+
+A sprijinit cultura greacă și școlile elene.
+
+
+
+Limba română a fost împinsă la margine.
+
+
+
+Domnia sa a deschis o epocă
+de nesiguranță.
+
+
+
+Poporul l-a privit mereu ca pe un străin.
+
+
+
+A lăsat în urmă amintirea unei stăpâniri reci.
+</p>
+
+</div>
+</div>
+
+<button class="close" onclick="ascunde('nicolae')">
+✖ Închide fereastra
+</button>
+
+</div>
+</div>
+
+<!-- ===================================================== -->
+<!-- ============== PANEL CONSTANTIN ===================== -->
+<!-- ===================================================== -->
+
+<div id="constantin" class="panel">
+
+    <div class="info-rapida">
+<p><b>Ani de domnie:</b> 1730–1769 (mai multe domnii)</p>
+<p><b>Origine:</b> Fanar, familie influentă</p>
+<p><b>Realizări:</b> desființarea rumâniei</p>
+<p><b>Imagine:</b> cel mai reformator fanariot</p>
+</div>
+
+
+<div class="tabel">
+
+<h2>Constantin Mavrocordat</h2>
+
+<div class="continut">
+
+<div class="stanga">
+<img src="poze/Constantin_Mavrocordat.jpg" class="poza-domn constantin">
+</div>
+
+<div class="dreapta">
+
+<p>
+Figura cea mai luminoasă dintre fanarioți.
+
+
+
+A domnit de numeroase ori în ambele țări.
+
+
+
+În 1740 a desființat rumânia.
+
+
+
+A introdus impozitul fix anual.
+
+
+
+A reorganizat justiția.
+
+
+
+A limitat abuzurile boierești.
+
+
+
+A sprijinit dezvoltarea orașelor.
+
+
+
+A încercat modernizarea statului.
+
+
+
+A fost influențat de idei europene.
+
+
+
+Totuși dependența de Poartă a rămas.
+</p>
+
+</div>
+</div>
+
+<button class="close" onclick="ascunde('constantin')">
+✖ Închide fereastra
+</button>
+
+</div>
+</div>
+
+<!-- ===================================================== -->
+<!-- ============== GHICA ================================ -->
+<!-- ===================================================== -->
+
+<div id="ghica" class="panel">
+
+    <div class="info-rapida">
+<p><b>Ani de domnie:</b> 1764–1767</p>
+<p><b>Origine:</b> familie greco-română</p>
+<p><b>Politică:</b> reforme limitate</p>
+<p><b>Imagine:</b> domn moderat, dar instabil</p>
+</div>
+
+
+<div class="tabel">
+
+<h2>Grigore Ghica</h2>
+
+<div class="continut">
+
+<div class="stanga">
+<img src="poze/Theodor_Aman_-_Grigore_Ghica_II.jpg" class="poza-domn ghica">
+</div>
+
+<div class="dreapta">
+
+<p>
+Domn dintr-o familie veche,
+dar prins în mecanismul fanariot.
+
+
+
+A încercat unele reforme limitate.
+
+
+
+A redus anumite dări.
+
+
+
+A întărit influența grecilor.
+
+
+
+Domnia a fost instabilă.
+
+
+Poporul nu a avut încredere în el.
+
+
+A rămas o figură controversată.
+</p>
+
+</div>
+</div>
+
+<button class="close" onclick="ascunde('ghica')">
+✖ Închide fereastra
+</button>
+
+</div>
+</div>
+
+<!-- ===================================================== -->
+<!-- ============== CARAGEA ============================== -->
+<!-- ===================================================== -->
+
+<div id="caragea" class="panel">
+
+    <div class="info-rapida">
+<p><b>Ani de domnie:</b> 1812–1818</p>
+<p><b>Eveniment:</b> ciuma lui Caragea</p>
+<p><b>Lege:</b> Legiuirea Caragea</p>
+<p><b>Imagine:</b> domn aspru și lacom</p>
+</div>
+
+
+<div class="tabel">
+
+<h2>Ioan Caragea</h2>
+
+<div class="continut">
+
+<div class="stanga">
+<img src="poze/IoanCaragea.png" class="poza-domn caragea">
+</div>
+
+<div class="dreapta">
+
+<p>
+Domnia sa a coincis cu marea ciumă.
+
+
+
+A rămas cunoscut prin Legiuirea Caragea.
+
+
+
+A impus biruri foarte grele.
+
+
+
+A strâns averi uriașe.
+
+
+
+Bucureștiul a suferit mult.
+
+
+
+La final a fugit cu bogățiile.
+</p>
+
+</div>
+</div>
+
+<button class="close" onclick="ascunde('caragea')">
+✖ Închide fereastra
+</button>
+
+</div>
+</div>
+
+<!-- ===================================================== -->
+<!-- ============== SUTU ================================= -->
+<!-- ===================================================== -->
+
+<div id="sutu" class="panel">
+
+    <div class="info-rapida">
+<p><b>Ani de domnie:</b> 1818–1821</p>
+<p><b>Context:</b> criza regimului</p>
+<p><b>Perioadă:</b> premergătoare lui Tudor</p>
+<p><b>Imagine:</b> ultimul fanariot</p>
+</div>
+
+
+<div class="tabel">
+
+<h2>Alexandru Suțu</h2>
+
+<div class="continut">
+
+<div class="stanga">
+<img src="poze/AlexandruSuțu.jpg" class="poza-domn sutu">
+</div>
+
+<div class="dreapta">
+
+<p>
+Ultimii ani ai epocii fanariote.
+
+
+Răscoalele erau tot mai dese.
+
+
+
+Influența greacă la apogeu.
+
+
+
+Țara era sărăcită.
+
+
+
+Se apropia 1821.
+
+
+
+Sistemul urma să cadă.
+</p>
+
+</div>
+</div>
+
+<button class="close" onclick="ascunde('sutu')">
+✖ Închide fereastra
+</button>
+
+</div>
+</div>
+
+<!-- ===================================================== -->
+<!-- ============== IPSILANTI ============================ -->
+<!-- ===================================================== -->
+
+<div id="ipsilanti" class="panel">
+
+<div class="info-rapida">
+<p><b>Ani de domnie:</b> 1774–1782</p>
+<p><b>Origine:</b> familie fanariotă influentă</p>
+<p><b>Politică:</b> reforme administrative</p>
+<p><b>Imagine:</b> domn cult și diplomat</p>
+</div>
+
+<div class="tabel">
+
+<h2>Alexandru Ipsilanti</h2>
+
+<div class="continut">
+
+<div class="stanga">
+<img src="poze/AlexandruIpsilati.jpg" class="poza-domn ipsilanti">
+</div>
+
+<div class="dreapta">
+
+<p>
+Unul dintre cei mai cunoscuți domni fanarioți.
+
+
+
+A încercat reorganizarea administrației.
+
+
+
+A introdus unele reforme fiscale.
+
+
+
+A sprijinit educația și cultura.
+
+
+
+A reorganizat justiția.
+
+
+
+A încercat stabilizarea finanțelor.
+
+
+
+A menținut relații diplomatice cu marile puteri.
+
+
+
+Domnia sa a adus o perioadă relativ stabilă.
+
+
+
+Totuși dependența de Imperiul Otoman a continuat.
+
+
+
+A rămas în istorie ca un fanariot moderat.
+</p>
+
+</div>
+</div>
+
+<button class="close" onclick="ascunde('ipsilanti')">
+✖ Închide fereastra
+</button>
+
+</div>
+</div>
+
+<!-- ===================================================== -->
+<!-- ============== CONTEXT ============================== -->
+<!-- ===================================================== -->
+
+<section id="context" class="pagina">
+
+<h2>Context Istoric</h2>
+
+<div class="eseu">
+
+<img src="poze/context.png" class="img-eseu">
+
+<p>
+În secolul al XVIII-lea, Imperiul Otoman se confrunta cu numeroase probleme politice și militare și încerca să își consolideze controlul asupra teritoriilor aflate sub influența sa.
+</p>
+
+<p>
+Țările Române aveau o importanță strategică deosebită, fiind situate la granița dintre Imperiul Otoman, Imperiul Habsburgic și Imperiul Rus.
+</p>
+
+<p>
+În această perioadă, unii domni pământeni au încercat să obțină mai multă autonomie și să stabilească legături cu marile puteri europene, fapt care a stârnit neîncrederea Porții.
+</p>
+
+<p>
+Sultanul considera că domnii români nu mai reprezentau o garanție suficientă de loialitate față de Imperiul Otoman.
+</p>
+
+<p>
+Din acest motiv, Poarta Otomană a decis să schimbe sistemul de conducere și să numească domni greci, proveniți din mediul fanariot, considerați mai ușor de controlat.
+</p>
+
+<p>
+Acești fanarioți proveneau din familii influente din Constantinopol și aveau experiență diplomatică și administrativă.
+</p>
+
+<p>
+Numirea lor în fruntea Moldovei și a Țării Românești era însoțită de plata unor sume foarte mari de bani, ceea ce transforma funcția domnească într-un instrument politic și financiar.
+</p>
+
+<p>
+În acest context internațional tensionat și instabil, regimul fanariot a apărut ca o soluție pentru interesele Imperiului Otoman, dar nu și pentru nevoile reale ale populației din principate.
+</p>
+
+<p>
+Astfel, instaurarea regimului fanariot a fost rezultatul direct al dorinței Porții de a avea un control mai strict asupra vieții politice din Țările Române.
+</p>
+
+</div>
+</section>
+
+
+<!-- ===================================================== -->
+<!-- ============== TRASATURI ============================ -->
+<!-- ===================================================== -->
+
+<section id="regim" class="pagina">
+
+<h2>Trăsăturile regimului</h2>
+
+<div class="eseu">
+
+<img src="poze/trasaturi.jpg" class="img-eseu">
+
+<p>
+O trăsătură fundamentală a regimului fanariot a fost numirea domnilor direct de către sultan, fără participarea boierimii și fără respectarea tradițiilor locale.
+</p>
+
+<p>
+Domnitorii nu își bazau autoritatea pe sprijinul populației, ci pe susținerea Porții Otomane.
+</p>
+
+<p>
+O altă caracteristică importantă a fost desființarea armatei proprii, ceea ce a redus capacitatea de apărare și a sporit dependența politică a principatelor.
+</p>
+
+<p>
+Administrația a fost dominată de funcționari greci, aduși de domnitori, care ocupau cele mai importante dregătorii.
+</p>
+
+<p>
+Boierii pământeni au fost treptat îndepărtați de la conducere, pierzându-și influența și rolul tradițional în viața politică.
+</p>
+
+<p>
+Fiscalitatea excesivă a devenit o realitate permanentă, deoarece domnii încercau să își recupereze banii cheltuiți pentru obținerea tronului.
+</p>
+
+<p>
+Populația era obligată să plătească numeroase dări, iar nemulțumirea socială a crescut constant.
+</p>
+
+<p>
+Influența grecească s-a manifestat nu doar în administrație, ci și în cultură, educație și viața publică.
+</p>
+
+<p>
+Limba greacă a fost frecvent folosită în cancelarii și școli, iar limba română a fost neglijată.
+</p>
+
+<p>
+Toate aceste trăsături au contribuit la slăbirea statului și la accentuarea dependenței față de Imperiul Otoman.
+</p>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

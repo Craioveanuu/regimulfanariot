@@ -1,0 +1,703 @@
+/* ===================================================== */
+/* STIL GENERAL                                          */
+/* ===================================================== */
+
+body{
+background:#0a0a0a;
+color:#e8d8a6;
+font-size:22px;
+font-family:Georgia;
+margin:0;
+cursor:url("imagini/sword.cur"), auto;
+}
+
+/* FUNDAL */
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-attachment:fixed;
+
+background:
+linear-gradient(rgba(0,0,0,0.85),rgba(30,0,0,0.85)),
+url('imagini/fundal.jpg');
+
+background-attachment:fixed;
+
+z-index:-1;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:30px;
+background:#120000;
+border-bottom:3px solid #5b0f14;
+}
+
+h1{
+font-size:60px;
+color:#c71f1f;
+text-shadow:0 0 10px red;
+
+}
+
+/* MENIU */
+nav{
+background:#180303;
+margin:20px;
+border-radius:20px;
+}
+
+nav a.activ{
+    background:#5b0f14;
+    box-shadow:0 0 10px red;
+    color:#fff;
+}
+
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+padding:10px;
+}
+
+nav a{
+    color:#ffcc66;
+    font-size:24px;
+    font-family: 'Cinzel', serif;
+
+    padding:12px 22px;
+    border-radius:18px;
+
+    text-decoration: none;   /* ASTA REZOLVĂ */
+
+    transition:0.4s;
+}
+
+nav a i{
+    margin-right:8px;
+    color:#c71f1f;      /* icon roșiatic */
+}
+
+
+nav a:hover{
+    background:#5b0f14;
+    color:#fff;
+    box-shadow:0 0 15px rgba(255,0,0,0.6);
+}
+
+
+/* SECTIUNI */
+section{
+margin:20px;
+padding:20px;
+
+/* AICI E SMECHERIA */
+section{
+background:
+linear-gradient(rgba(10,0,0,0.88), rgba(20,0,0,0.88)),
+url('imagini/fundal.jpg');
+
+box-shadow:0 0 25px rgba(255,0,0,0.2);
+}
+
+
+background-size:cover;
+background-position:center;
+
+border-radius:20px;
+border:2px solid #5b0f14;
+}
+
+
+/* BUTOANE DOMNI */
+.galerie{
+display:flex;
+flex-direction:row;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+
+.card{
+background:#1a0505;
+padding:14px 26px;
+border-radius:18px;
+width:fit-content;
+min-width:260px;
+text-align:center;
+cursor:pointer;
+transition:0.4s;
+}
+
+.card:hover{
+background:#3b0a0a;
+transform:scale(1.08);
+box-shadow:0 0 15px red;
+}
+
+/* PANEL */
+.panel{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.92);
+}
+
+/* TABEL CU TRANSPARENTA */
+.tabel{
+background:rgba(10,0,0,0.72);
+width:85%;
+margin:3% auto;
+padding:30px;
+
+border:3px solid #8a0f14;
+border-radius:25px;
+}
+
+/* LAYOUT 35 / 65 */
+.continut{
+display:flex;
+gap:20px;
+min-height:520px;
+}
+
+.stanga{
+width:50%;
+display:flex;
+align-items:center;
+}
+
+.dreapta{
+width:35%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.dreapta p{
+font-size:40px;
+line-height:1.7;
+}
+
+/* BUTON INCHIDE */
+.close{
+background:linear-gradient(#6b0a0a,#3b0505);
+padding:14px 26px;
+font-size:24px;
+border-radius:20px;
+cursor:pointer;
+}
+
+.close:hover{
+box-shadow:0 0 15px red;
+}
+
+.pagina{
+display:none;
+}
+
+.pagina.activa{
+display:block;
+}
+
+/* ===================== */
+/* ESEU / COMPUNERE     */
+/* ===================== */
+
+.eseu{
+max-width:900px;
+margin:auto;
+
+background:rgba(20,10,0,0.25);
+padding:25px;
+border-radius:15px;
+}
+
+.eseu p{
+font-size:26px;
+line-height:1.9;
+text-align:justify;
+text-indent:40px;
+margin-bottom:18px;
+}
+
+.img-eseu{
+display:block;
+max-width:420px;
+width:100%;
+margin:25px auto 35px auto;
+border-radius:18px;
+box-shadow:0 0 20px rgba(255,0,0,0.4);
+border:3px solid #8a0f14;
+}
+
+/* ===== CONTROL IMAGINI FANARIOTI ===== */
+
+.stanga img{
+    width: 100%;
+    max-width: 420px;
+
+    /* colțuri smooth */
+    border-radius: 25px;
+
+    /* chenar */
+    border: 4px solid #8a0f14;
+
+    /* umbră */
+    box-shadow: 0 0 20px rgba(255,0,0,0.5);
+
+    margin: auto;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+}
+
+.stanga img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 30px red;
+}
+
+
+.poza-domn{
+    position: relative;
+}
+
+/* AICI LE MISTI TU CUM VREI */
+
+.nicolae{
+    top: -10px;
+    left: 5px;
+}
+
+.constantin{
+    top: 0px;
+    left: -15px;
+}
+
+.ghica{
+    top: 10px;
+}
+
+.ipsilanti{
+    top: 0px;
+    left: 0px;
+}
+
+
+.caragea{
+    left: 10px;
+}
+
+.sutu{
+    top: -5px;
+}
+
+
+/* ===== ELEMENTE NOI DOMNI ===== */
+
+.timeline{
+    margin-top:25px;
+    padding:12px;
+
+    background:rgba(20,0,0,0.8);
+    border-left:4px solid #c71f1f;
+
+    font-size:22px;
+    text-align:center;
+}
+
+.info-rapida{
+    background:rgba(0,0,0,0.6);
+    padding:10px;
+    border-left:3px solid #c71f1f;
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.card{
+min-width:220px;
+font-size:20px;
+}
+
+.timeline{
+font-size:24px;
+color:#ffcc66;
+letter-spacing:1px;
+text-align:center;
+margin-top:15px;
+}
+
+.intro-domni{
+text-align:center;
+margin-bottom:15px;
+font-size:22px;
+}
+
+/* ===================================================== */
+/* ANIMATII GENERALE                                    */
+/* ===================================================== */
+
+html{
+scroll-behavior:smooth;
+}
+
+/* FADE LA SCROLL */
+
+.fade{
+opacity:0;
+transform:translateY(60px);
+transition:all 1s ease;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* CARDURI ANIMATE */
+
+.card{
+background:#1a0505;
+padding:14px 26px;
+border-radius:18px;
+width:fit-content;
+min-width:260px;
+text-align:center;
+cursor:pointer;
+
+transition:0.4s;
+position:relative;
+overflow:hidden;
+}
+
+.card::after{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,0,0,0.5),transparent);
+transition:0.6s;
+}
+
+.card:hover::after{
+left:100%;
+}
+
+.card:hover{
+background:#3b0a0a;
+transform:scale(1.1);
+box-shadow:0 0 25px red;
+}
+
+/* PANEL ANIMAT */
+
+.panel{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,0.92);
+
+animation:fadePanel 0.5s ease;
+}
+
+@keyframes fadePanel{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+/* TABEL APARE CU ZOOM */
+
+.tabel{
+background:rgba(10,0,0,0.72);
+width:85%;
+margin:3% auto;
+padding:30px;
+
+border:3px solid #8a0f14;
+border-radius:25px;
+
+animation:zoomPanel 0.5s ease;
+}
+
+@keyframes zoomPanel{
+from{
+transform:scale(0.8);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}
+
+/* TITLURI CU GLOW */
+
+h2{
+overflow:hidden;
+white-space:nowrap;
+border-right:3px solid red;
+width:0;
+animation:typing 2s steps(20,end) forwards;
+}
+
+@keyframes typing{
+to{
+width:100%;
+}
+}
+
+/* IMAGINI FADE */
+
+.img-eseu{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.img-eseu.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card{
+opacity:0;
+animation:apareCard 0.8s forwards;
+}
+
+.card:nth-child(1){animation-delay:0.2s;}
+.card:nth-child(2){animation-delay:0.4s;}
+.card:nth-child(3){animation-delay:0.6s;}
+.card:nth-child(4){animation-delay:0.8s;}
+.card:nth-child(5){animation-delay:1s;}
+.card:nth-child(6){animation-delay:1.2s;}
+
+@keyframes apareCard{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+width:12px;
+}
+
+::-webkit-scrollbar-track{
+background:#120000;
+}
+
+::-webkit-scrollbar-thumb{
+background:#8a0f14;
+border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:#c71f1f;
+}
+
+/* ============================= */
+/* LOADING INTRO CINEMATIC      */
+/* ============================= */
+
+#loading-screen{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:#050000;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+transition:opacity 1.2s ease, transform 1.2s ease;
+}
+
+#loading-screen.hide{
+opacity:0;
+transform:scale(1.1);
+pointer-events:none;
+}
+
+.loading-content{
+text-align:center;
+color:#ffcc66;
+}
+
+/* PERGAMENT */
+
+.pergament{
+width:260px;
+opacity:0;
+
+animation:pergamentAppear 2s forwards;
+}
+
+/* TITLU */
+
+.loading-title{
+font-size:60px;
+color:#c71f1f;
+
+opacity:0;
+
+animation:titleAppear 2s forwards;
+animation-delay:1s;
+}
+
+/* LINIE HARTA */
+
+.map-line{
+width:0;
+height:3px;
+
+background:#c71f1f;
+
+margin:25px auto;
+
+animation:lineDraw 2s forwards;
+animation-delay:2s;
+}
+
+/* BARA LOADING */
+
+.loading-bar{
+width:400px;
+height:6px;
+
+background:#220000;
+
+margin:25px auto;
+
+border-radius:10px;
+
+overflow:hidden;
+
+opacity:0;
+
+animation:barAppear 1s forwards;
+animation-delay:2.5s;
+}
+
+.loading-progress{
+height:100%;
+width:0%;
+
+background:linear-gradient(90deg,#c71f1f,#ff4444);
+
+animation:loadBar 3s forwards;
+animation-delay:2.5s;
+}
+
+/* TEXT */
+
+.loading-text{
+font-size:26px;
+
+margin-top:20px;
+
+opacity:0;
+
+animation:textAppear 2s forwards;
+animation-delay:3s;
+}
+
+/* ================= */
+/* ANIMATII          */
+/* ================= */
+
+@keyframes pergamentAppear{
+
+0%{
+opacity:0;
+transform:scale(0.7);
+}
+
+100%{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+@keyframes titleAppear{
+
+0%{
+opacity:0;
+transform:translateY(-40px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes lineDraw{
+
+0%{width:0}
+
+100%{width:320px}
+
+}
+
+@keyframes barAppear{
+
+0%{opacity:0}
+
+100%{opacity:1}
+
+}
+
+@keyframes loadBar{
+
+0%{width:0}
+
+100%{width:100%}
+
+}
+
+@keyframes textAppear{
+
+0%{
+opacity:0;
+transform:translateY(20px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
